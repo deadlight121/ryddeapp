@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ryddeapp</title>
-  <!-- Fonter: Fraunces og Nunito Sans fra Google Fonts (SIL Open Font License) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -31,6 +30,8 @@
         </div>
       </header>
 
+      <p id="melding" class="feil" role="alert"></p>
+
       <section id="oppgaveliste" class="oppgaver" aria-live="polite"></section>
 
       <button class="ny" id="apneNy" aria-label="Ny oppgave">+</button>
@@ -38,11 +39,16 @@
 
   </div>
 
-  <!-- Ny oppgave -->
   <dialog id="nyDialog">
     <h2>Ny oppgave</h2>
-    <label for="tittel">Hva skal gjøres?</label>
-    <input id="tittel" type="text" maxlength="60">
+    <label for="mal">Hva skal gjøres?</label>
+    <select id="mal"></select>
+
+    <div id="egenBoks" hidden>
+      <label for="tittel">Skriv din egen</label>
+      <input id="tittel" type="text" maxlength="60">
+    </div>
+    <p id="nyFeil" class="feil" role="alert"></p>
     <fieldset>
       <legend>Poeng</legend>
       <div class="poengvalg">
@@ -58,7 +64,6 @@
     </div>
   </dialog>
 
-  <!-- Statistikk -->
   <dialog id="statDialog">
     <h2>Denne måneden</h2>
     <div id="statListe"></div>

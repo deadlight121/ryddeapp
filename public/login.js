@@ -1,16 +1,13 @@
-// Innlogging. Backend (/api/login) lages senere med express-session og bcrypt.
-
 const skjema = document.getElementById("loginSkjema");
 const feil = document.getElementById("feil");
 
 skjema.addEventListener("submit", async (e) => {
-  e.preventDefault();          // hindrer at siden lastes på nytt
+  e.preventDefault();    
   feil.textContent = "";
 
   const brukernavn = document.getElementById("brukernavn").value.trim();
   const passord = document.getElementById("passord").value;
 
-  // Sjekk på klientsiden (serveren må sjekke igjen!)
   if (brukernavn === "" || passord === "") {
     feil.textContent = "Fyll inn både brukernavn og passord.";
     return;
@@ -24,7 +21,7 @@ skjema.addEventListener("submit", async (e) => {
     });
 
     if (svar.ok) {
-      window.location.href = "index.html";   // innlogget: gå til hovedsiden
+      window.location.href = "index.html";  
     } else {
       feil.textContent = "Feil brukernavn eller passord. Freya er ikke imponert.";
     }
