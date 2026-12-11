@@ -2,6 +2,17 @@
   "name": "ryddeapp",
   "version": "1.0.0",
   "description": "Husarbeidsapp for familien: ta, gjør og se hvem som har ryddet",
+  "homepage": "https://github.com/deadlight121/ryddeapp#readme",
+  "bugs": {
+    "url": "https://github.com/deadlight121/ryddeapp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deadlight121/ryddeapp.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
